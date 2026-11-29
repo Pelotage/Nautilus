@@ -1,0 +1,550 @@
+{
+  "element_id": "l1",
+  "mode": "Ocean",
+  "ttw": {
+    "value": 1999296.2147762934,
+    "node": {
+      "label": "TTW emissions",
+      "value": 1999296.2147762934,
+      "method": "lanes-golden",
+      "factor": null,
+      "quality": null,
+      "inputs": [
+        {
+          "label": "transport activity",
+          "value": 392018.86564241047,
+          "method": null,
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "consignment mass",
+              "value": 20.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
+              "label": "sea distance (SFD)",
+              "value": 19600.943282120523,
+              "method": null,
+              "factor": {
+                "source": "marnet-searoute-py",
+                "digest": "sha256:b06f41c60d687023066324386326bba74b25c1e80b8a9b6603eae314982fca52"
+              },
+              "quality": {
+                "tier": "Modelled",
+                "source_kind": "Secondary"
+              },
+              "inputs": [
+                {
+                  "label": "snap origin",
+                  "value": 1.4608673647190893,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                },
+                {
+                  "label": "network path via malacca, babalmandab, suez, gibraltar; closed: bering, don-volga, northwest",
+                  "value": 19595.084980999993,
+                  "method": null,
+                  "factor": {
+                    "source": "marnet-searoute-py",
+                    "digest": "sha256:b06f41c60d687023066324386326bba74b25c1e80b8a9b6603eae314982fca52"
+                  },
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                },
+                {
+                  "label": "snap destination",
+                  "value": 4.397433755809161,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TOC intensity per t-km",
+          "value": {
+            "ttw": {
+              "ch4": 0.0,
+              "co2": 0.0,
+              "co2e": 5.1,
+              "n2o": 0.0
+            },
+            "wtt": {
+              "ch4": 0.0,
+              "co2": 0.0,
+              "co2e": 0.9,
+              "n2o": 0.0
+            }
+          },
+          "method": null,
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "lane factor demo/dry (WTW g CO2e/TEU-km)",
+              "value": 60.0,
+              "method": null,
+              "factor": {
+                "source": "lanes-golden",
+                "digest": "sha256:d2d75bb5131dee60ffb86ed8db81ea9d9f3a7647799aa8215d84f8cb6f4d2854"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            },
+            {
+              "label": "distance adjustment factor",
+              "value": 1.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
+              "label": "tonnes per TEU (GLEC default)",
+              "value": 10.0,
+              "method": null,
+              "factor": null,
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "wtt": {
+    "value": 352816.97907816945,
+    "node": {
+      "label": "WTT emissions",
+      "value": 352816.97907816945,
+      "method": "lanes-golden",
+      "factor": null,
+      "quality": null,
+      "inputs": [
+        {
+          "label": "transport activity",
+          "value": 392018.86564241047,
+          "method": null,
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "consignment mass",
+              "value": 20.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
+              "label": "sea distance (SFD)",
+              "value": 19600.943282120523,
+              "method": null,
+              "factor": {
+                "source": "marnet-searoute-py",
+                "digest": "sha256:b06f41c60d687023066324386326bba74b25c1e80b8a9b6603eae314982fca52"
+              },
+              "quality": {
+                "tier": "Modelled",
+                "source_kind": "Secondary"
+              },
+              "inputs": [
+                {
+                  "label": "snap origin",
+                  "value": 1.4608673647190893,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                },
+                {
+                  "label": "network path via malacca, babalmandab, suez, gibraltar; closed: bering, don-volga, northwest",
+                  "value": 19595.084980999993,
+                  "method": null,
+                  "factor": {
+                    "source": "marnet-searoute-py",
+                    "digest": "sha256:b06f41c60d687023066324386326bba74b25c1e80b8a9b6603eae314982fca52"
+                  },
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                },
+                {
+                  "label": "snap destination",
+                  "value": 4.397433755809161,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "TOC intensity per t-km",
+          "value": {
+            "ttw": {
+              "ch4": 0.0,
+              "co2": 0.0,
+              "co2e": 5.1,
+              "n2o": 0.0
+            },
+            "wtt": {
+              "ch4": 0.0,
+              "co2": 0.0,
+              "co2e": 0.9,
+              "n2o": 0.0
+            }
+          },
+          "method": null,
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "lane factor demo/dry (WTW g CO2e/TEU-km)",
+              "value": 60.0,
+              "method": null,
+              "factor": {
+                "source": "lanes-golden",
+                "digest": "sha256:d2d75bb5131dee60ffb86ed8db81ea9d9f3a7647799aa8215d84f8cb6f4d2854"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            },
+            {
+              "label": "distance adjustment factor",
+              "value": 1.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
+              "label": "tonnes per TEU (GLEC default)",
+              "value": 10.0,
+              "method": null,
+              "factor": null,
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "wtw": {
+    "value": 2352113.193854463,
+    "node": {
+      "label": "WTW emissions",
+      "value": 2352113.193854463,
+      "method": "lanes-golden",
+      "factor": null,
+      "quality": null,
+      "inputs": [
+        {
+          "label": "TTW emissions",
+          "value": 1999296.2147762934,
+          "method": "lanes-golden",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "transport activity",
+              "value": 392018.86564241047,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 20.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "sea distance (SFD)",
+                  "value": 19600.943282120523,
+                  "method": null,
+                  "factor": {
+                    "source": "marnet-searoute-py",
+                    "digest": "sha256:b06f41c60d687023066324386326bba74b25c1e80b8a9b6603eae314982fca52"
+                  },
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": [
+                    {
+                      "label": "snap origin",
+                      "value": 1.4608673647190893,
+                      "method": null,
+                      "factor": null,
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    },
+                    {
+                      "label": "network path via malacca, babalmandab, suez, gibraltar; closed: bering, don-volga, northwest",
+                      "value": 19595.084980999993,
+                      "method": null,
+                      "factor": {
+                        "source": "marnet-searoute-py",
+                        "digest": "sha256:b06f41c60d687023066324386326bba74b25c1e80b8a9b6603eae314982fca52"
+                      },
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    },
+                    {
+                      "label": "snap destination",
+                      "value": 4.397433755809161,
+                      "method": null,
+                      "factor": null,
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "TOC intensity per t-km",
+              "value": {
+                "ttw": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 5.1,
+                  "n2o": 0.0
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 0.9,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "lane factor demo/dry (WTW g CO2e/TEU-km)",
+                  "value": 60.0,
+                  "method": null,
+                  "factor": {
+                    "source": "lanes-golden",
+                    "digest": "sha256:d2d75bb5131dee60ffb86ed8db81ea9d9f3a7647799aa8215d84f8cb6f4d2854"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                },
+                {
+                  "label": "distance adjustment factor",
+                  "value": 1.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "tonnes per TEU (GLEC default)",
+                  "value": 10.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "WTT emissions",
+          "value": 352816.97907816945,
+          "method": "lanes-golden",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "transport activity",
+              "value": 392018.86564241047,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 20.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "sea distance (SFD)",
+                  "value": 19600.943282120523,
+                  "method": null,
+                  "factor": {
+                    "source": "marnet-searoute-py",
+                    "digest": "sha256:b06f41c60d687023066324386326bba74b25c1e80b8a9b6603eae314982fca52"
+                  },
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": [
+                    {
+                      "label": "snap origin",
+                      "value": 1.4608673647190893,
+                      "method": null,
+                      "factor": null,
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    },
+                    {
+                      "label": "network path via malacca, babalmandab, suez, gibraltar; closed: bering, don-volga, northwest",
+                      "value": 19595.084980999993,
+                      "method": null,
+                      "factor": {
+                        "source": "marnet-searoute-py",
+                        "digest": "sha256:b06f41c60d687023066324386326bba74b25c1e80b8a9b6603eae314982fca52"
+                      },
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    },
+                    {
+                      "label": "snap destination",
+                      "value": 4.397433755809161,
+                      "method": null,
+                      "factor": null,
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "TOC intensity per t-km",
+              "value": {
+                "ttw": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 5.1,
+                  "n2o": 0.0
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 0.9,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "lane factor demo/dry (WTW g CO2e/TEU-km)",
+                  "value": 60.0,
+                  "method": null,
+                  "factor": {
+                    "source": "lanes-golden",
+                    "digest": "sha256:d2d75bb5131dee60ffb86ed8db81ea9d9f3a7647799aa8215d84f8cb6f4d2854"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                },
+                {
+                  "label": "distance adjustment factor",
+                  "value": 1.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "tonnes per TEU (GLEC default)",
+                  "value": 10.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
