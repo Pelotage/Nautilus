@@ -29,6 +29,8 @@ unsafe_code = "forbid"
 missing_docs = "warn"
 
 [workspace.dependencies]
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
 # Internal crates. The graph they imply is the architecture: see plans/0001.
 nautilus-units = { path = "crates/nautilus-units" }
 nautilus-model = { path = "crates/nautilus-model" }
