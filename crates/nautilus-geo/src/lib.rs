@@ -1,5 +1,8 @@
 //! Mode-agnostic geometry only (great-circle, coordinates, graph helpers).
 
+mod graph;
+pub use graph::{Graph, NO_TAG, Path};
+
 use nautilus_model::Location;
 use nautilus_units::Kilometres;
 
