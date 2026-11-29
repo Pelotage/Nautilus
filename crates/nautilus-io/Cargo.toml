@@ -4,7 +4,7 @@ description = "CSV/JSON/Parquet ingest. The untrusted-input boundary; fuzz targe
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-publish = false
+publish.workspace = true
 
 [lints]
 workspace = true

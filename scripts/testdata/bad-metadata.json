@@ -1,0 +1,6 @@
+{"packages":[
+ {"name":"nautilus-road","dependencies":[{"name":"nautilus-ocean","kind":null}]},
+ {"name":"nautilus-ocean","dependencies":[]},
+ {"name":"nautilus-model","dependencies":[{"name":"nautilus-core","kind":null}]},
+ {"name":"nautilus-core","dependencies":[]}
+]}

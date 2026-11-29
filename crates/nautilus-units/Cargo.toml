@@ -4,7 +4,7 @@ description = "Type-safe physical quantities. Nothing else may define a physical
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-publish = false
+publish.workspace = true
 
 [lints]
 workspace = true

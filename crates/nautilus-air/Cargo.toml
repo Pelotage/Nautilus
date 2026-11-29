@@ -4,7 +4,7 @@ description = "Air pipeline: great-circle + detour, chargeable weight, IATA RP 1
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-publish = false
+publish.workspace = true
 
 [lints]
 workspace = true

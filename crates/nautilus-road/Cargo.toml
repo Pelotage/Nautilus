@@ -4,7 +4,7 @@ description = "Road pipeline: pinned road-network routing, vehicle class, load f
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-publish = false
+publish.workspace = true
 
 [lints]
 workspace = true

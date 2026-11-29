@@ -4,7 +4,7 @@ description = "Mode-agnostic geometry only (great-circle, coordinates, graph hel
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-publish = false
+publish.workspace = true
 
 [lints]
 workspace = true

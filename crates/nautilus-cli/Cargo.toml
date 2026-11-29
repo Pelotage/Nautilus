@@ -4,7 +4,7 @@ description = "The `nautilus` binary: calc, batch, restate, trace, factorset."
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-publish = false
+publish.workspace = true
 
 [lints]
 workspace = true

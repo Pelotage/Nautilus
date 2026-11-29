@@ -4,7 +4,7 @@ description = "Multi-leg orchestration. The ONLY crate aware of more than one mo
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-publish = false
+publish.workspace = true
 
 [lints]
 workspace = true

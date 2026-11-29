@@ -4,7 +4,7 @@ description = "Deterministic Monte Carlo, interval propagation, pedigree-matrix 
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-publish = false
+publish.workspace = true
 
 [lints]
 workspace = true
