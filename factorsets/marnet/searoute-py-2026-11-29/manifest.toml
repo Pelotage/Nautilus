@@ -1,0 +1,18 @@
+id = "marnet-searoute-py"
+publisher = "Eurostat (MARNET) via searoute-py"
+vintage = 2026
+license = "EUPL-1.2"
+redistributable = "yes"
+source_url = "https://raw.githubusercontent.com/genthalili/searoute-py/main/searoute/data/marnet_searoute.geojson"
+notes = "Network origin: Oak Ridge National Laboratory CTA Global Shipping Lane Network 2000, enriched by Eurostat with AIS-based lines around Europe; converted by tools/marnet/convert.py."
+
+[metadata]
+upstream_sha256 = "sha256:699bfecdee086c69768324ae98b49ba8d028a44e064df91e0a1728646bf20374"
+distance_unit = "km"
+earth_radius_km = "6371.0088"
+retrieved = "2026-11-29"
+converter = "tools/marnet/convert.py"
+
+[files]
+"nodes.csv" = "sha256:7d234068af8996c5b0ac190e045904ed8d72fbd5e1b14f70228e9859c22de05c"
+"edges.csv" = "sha256:ef335aacea7937388c2c4c479f83b04af4db440b59a0c09c70271d8ffdf67763"

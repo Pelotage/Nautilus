@@ -31,4 +31,4 @@ customer-licensed data from outside the repository.
 
 | Source | Vintage | License | Redistributable |
 | --- | --- | --- | --- |
-| _none yet_ | | | |
+| marnet (searoute-py) | 2026-11-29 | EUPL-1.2 | yes |
