@@ -11,3 +11,7 @@ workspace = true
 
 [dependencies]
 nautilus-units.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
