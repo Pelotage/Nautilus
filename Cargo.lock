@@ -65,6 +65,7 @@ dependencies = [
  "nautilus-trace",
  "nautilus-units",
  "serde",
+ "serde_json",
 ]
 
 [[package]]

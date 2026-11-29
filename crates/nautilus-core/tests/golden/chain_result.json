@@ -1,0 +1,970 @@
+{
+  "method": "stub",
+  "gwp": "IPCC-AR6-GWP100",
+  "scope": "Wtw",
+  "elements": [
+    {
+      "element_id": "leg1",
+      "mode": "Air",
+      "ttw": {
+        "value": 5603817.82862652,
+        "node": {
+          "label": "TTW emissions",
+          "value": 5603817.82862652,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "transport activity",
+              "value": 11080.037940332175,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 2.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "great-circle distance",
+                  "value": 5540.0189701660875,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            },
+            {
+              "label": "TOC intensity air-longhaul",
+              "value": {
+                "ttw": {
+                  "ch4": 0.01,
+                  "co2": 500.0,
+                  "co2e": 0.0,
+                  "n2o": 0.02
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 100.0,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": {
+                "source": "stub",
+                "digest": "none"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        }
+      },
+      "wtt": {
+        "value": 1108003.7940332175,
+        "node": {
+          "label": "WTT emissions",
+          "value": 1108003.7940332175,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "transport activity",
+              "value": 11080.037940332175,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 2.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "great-circle distance",
+                  "value": 5540.0189701660875,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            },
+            {
+              "label": "TOC intensity air-longhaul",
+              "value": {
+                "ttw": {
+                  "ch4": 0.01,
+                  "co2": 500.0,
+                  "co2e": 0.0,
+                  "n2o": 0.02
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 100.0,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": {
+                "source": "stub",
+                "digest": "none"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        }
+      },
+      "wtw": {
+        "value": 6711821.622659737,
+        "node": {
+          "label": "WTW emissions",
+          "value": 6711821.622659737,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "TTW emissions",
+              "value": 5603817.82862652,
+              "method": "stub",
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "transport activity",
+                  "value": 11080.037940332175,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": [
+                    {
+                      "label": "consignment mass",
+                      "value": 2.0,
+                      "method": null,
+                      "factor": null,
+                      "quality": null,
+                      "inputs": []
+                    },
+                    {
+                      "label": "great-circle distance",
+                      "value": 5540.0189701660875,
+                      "method": null,
+                      "factor": null,
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    }
+                  ]
+                },
+                {
+                  "label": "TOC intensity air-longhaul",
+                  "value": {
+                    "ttw": {
+                      "ch4": 0.01,
+                      "co2": 500.0,
+                      "co2e": 0.0,
+                      "n2o": 0.02
+                    },
+                    "wtt": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 100.0,
+                      "n2o": 0.0
+                    }
+                  },
+                  "method": null,
+                  "factor": {
+                    "source": "stub",
+                    "digest": "none"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            },
+            {
+              "label": "WTT emissions",
+              "value": 1108003.7940332175,
+              "method": "stub",
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "transport activity",
+                  "value": 11080.037940332175,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": [
+                    {
+                      "label": "consignment mass",
+                      "value": 2.0,
+                      "method": null,
+                      "factor": null,
+                      "quality": null,
+                      "inputs": []
+                    },
+                    {
+                      "label": "great-circle distance",
+                      "value": 5540.0189701660875,
+                      "method": null,
+                      "factor": null,
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    }
+                  ]
+                },
+                {
+                  "label": "TOC intensity air-longhaul",
+                  "value": {
+                    "ttw": {
+                      "ch4": 0.01,
+                      "co2": 500.0,
+                      "co2e": 0.0,
+                      "n2o": 0.02
+                    },
+                    "wtt": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 100.0,
+                      "n2o": 0.0
+                    }
+                  },
+                  "method": null,
+                  "factor": {
+                    "source": "stub",
+                    "digest": "none"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "element_id": "stay1",
+      "mode": null,
+      "ttw": {
+        "value": 2000.0,
+        "node": {
+          "label": "TTW emissions",
+          "value": 2000.0,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "consignment mass",
+              "value": 2.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
+              "label": "HOC intensity airport-hub",
+              "value": {
+                "ttw": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 1000.0,
+                  "n2o": 0.0
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 0.0,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": {
+                "source": "stub",
+                "digest": "none"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        }
+      },
+      "wtt": {
+        "value": 0.0,
+        "node": {
+          "label": "WTT emissions",
+          "value": 0.0,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "consignment mass",
+              "value": 2.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
+              "label": "HOC intensity airport-hub",
+              "value": {
+                "ttw": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 1000.0,
+                  "n2o": 0.0
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 0.0,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": {
+                "source": "stub",
+                "digest": "none"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        }
+      },
+      "wtw": {
+        "value": 2000.0,
+        "node": {
+          "label": "WTW emissions",
+          "value": 2000.0,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "TTW emissions",
+              "value": 2000.0,
+              "method": "stub",
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 2.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "HOC intensity airport-hub",
+                  "value": {
+                    "ttw": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 1000.0,
+                      "n2o": 0.0
+                    },
+                    "wtt": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 0.0,
+                      "n2o": 0.0
+                    }
+                  },
+                  "method": null,
+                  "factor": {
+                    "source": "stub",
+                    "digest": "none"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            },
+            {
+              "label": "WTT emissions",
+              "value": 0.0,
+              "method": "stub",
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 2.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "HOC intensity airport-hub",
+                  "value": {
+                    "ttw": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 1000.0,
+                      "n2o": 0.0
+                    },
+                    "wtt": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 0.0,
+                      "n2o": 0.0
+                    }
+                  },
+                  "method": null,
+                  "factor": {
+                    "source": "stub",
+                    "digest": "none"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "co2e_ttw": {
+    "value": 5605817.82862652,
+    "node": {
+      "label": "chain TTW total",
+      "value": 5605817.82862652,
+      "method": "stub",
+      "factor": null,
+      "quality": null,
+      "inputs": [
+        {
+          "label": "TTW emissions",
+          "value": 5603817.82862652,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "transport activity",
+              "value": 11080.037940332175,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 2.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "great-circle distance",
+                  "value": 5540.0189701660875,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            },
+            {
+              "label": "TOC intensity air-longhaul",
+              "value": {
+                "ttw": {
+                  "ch4": 0.01,
+                  "co2": 500.0,
+                  "co2e": 0.0,
+                  "n2o": 0.02
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 100.0,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": {
+                "source": "stub",
+                "digest": "none"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        },
+        {
+          "label": "TTW emissions",
+          "value": 2000.0,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "consignment mass",
+              "value": 2.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
+              "label": "HOC intensity airport-hub",
+              "value": {
+                "ttw": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 1000.0,
+                  "n2o": 0.0
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 0.0,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": {
+                "source": "stub",
+                "digest": "none"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "co2e_wtt": {
+    "value": 1108003.7940332175,
+    "node": {
+      "label": "chain WTT total",
+      "value": 1108003.7940332175,
+      "method": "stub",
+      "factor": null,
+      "quality": null,
+      "inputs": [
+        {
+          "label": "WTT emissions",
+          "value": 1108003.7940332175,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "transport activity",
+              "value": 11080.037940332175,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 2.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "great-circle distance",
+                  "value": 5540.0189701660875,
+                  "method": null,
+                  "factor": null,
+                  "quality": {
+                    "tier": "Modelled",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            },
+            {
+              "label": "TOC intensity air-longhaul",
+              "value": {
+                "ttw": {
+                  "ch4": 0.01,
+                  "co2": 500.0,
+                  "co2e": 0.0,
+                  "n2o": 0.02
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 100.0,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": {
+                "source": "stub",
+                "digest": "none"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        },
+        {
+          "label": "WTT emissions",
+          "value": 0.0,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "consignment mass",
+              "value": 2.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
+              "label": "HOC intensity airport-hub",
+              "value": {
+                "ttw": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 1000.0,
+                  "n2o": 0.0
+                },
+                "wtt": {
+                  "ch4": 0.0,
+                  "co2": 0.0,
+                  "co2e": 0.0,
+                  "n2o": 0.0
+                }
+              },
+              "method": null,
+              "factor": {
+                "source": "stub",
+                "digest": "none"
+              },
+              "quality": {
+                "tier": "Default",
+                "source_kind": "Secondary"
+              },
+              "inputs": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "co2e_wtw": {
+    "value": 6713821.622659737,
+    "node": {
+      "label": "chain WTW total",
+      "value": 6713821.622659737,
+      "method": "stub",
+      "factor": null,
+      "quality": null,
+      "inputs": [
+        {
+          "label": "chain TTW total",
+          "value": 5605817.82862652,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "TTW emissions",
+              "value": 5603817.82862652,
+              "method": "stub",
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "transport activity",
+                  "value": 11080.037940332175,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": [
+                    {
+                      "label": "consignment mass",
+                      "value": 2.0,
+                      "method": null,
+                      "factor": null,
+                      "quality": null,
+                      "inputs": []
+                    },
+                    {
+                      "label": "great-circle distance",
+                      "value": 5540.0189701660875,
+                      "method": null,
+                      "factor": null,
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    }
+                  ]
+                },
+                {
+                  "label": "TOC intensity air-longhaul",
+                  "value": {
+                    "ttw": {
+                      "ch4": 0.01,
+                      "co2": 500.0,
+                      "co2e": 0.0,
+                      "n2o": 0.02
+                    },
+                    "wtt": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 100.0,
+                      "n2o": 0.0
+                    }
+                  },
+                  "method": null,
+                  "factor": {
+                    "source": "stub",
+                    "digest": "none"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            },
+            {
+              "label": "TTW emissions",
+              "value": 2000.0,
+              "method": "stub",
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 2.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "HOC intensity airport-hub",
+                  "value": {
+                    "ttw": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 1000.0,
+                      "n2o": 0.0
+                    },
+                    "wtt": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 0.0,
+                      "n2o": 0.0
+                    }
+                  },
+                  "method": null,
+                  "factor": {
+                    "source": "stub",
+                    "digest": "none"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "chain WTT total",
+          "value": 1108003.7940332175,
+          "method": "stub",
+          "factor": null,
+          "quality": null,
+          "inputs": [
+            {
+              "label": "WTT emissions",
+              "value": 1108003.7940332175,
+              "method": "stub",
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "transport activity",
+                  "value": 11080.037940332175,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": [
+                    {
+                      "label": "consignment mass",
+                      "value": 2.0,
+                      "method": null,
+                      "factor": null,
+                      "quality": null,
+                      "inputs": []
+                    },
+                    {
+                      "label": "great-circle distance",
+                      "value": 5540.0189701660875,
+                      "method": null,
+                      "factor": null,
+                      "quality": {
+                        "tier": "Modelled",
+                        "source_kind": "Secondary"
+                      },
+                      "inputs": []
+                    }
+                  ]
+                },
+                {
+                  "label": "TOC intensity air-longhaul",
+                  "value": {
+                    "ttw": {
+                      "ch4": 0.01,
+                      "co2": 500.0,
+                      "co2e": 0.0,
+                      "n2o": 0.02
+                    },
+                    "wtt": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 100.0,
+                      "n2o": 0.0
+                    }
+                  },
+                  "method": null,
+                  "factor": {
+                    "source": "stub",
+                    "digest": "none"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            },
+            {
+              "label": "WTT emissions",
+              "value": 0.0,
+              "method": "stub",
+              "factor": null,
+              "quality": null,
+              "inputs": [
+                {
+                  "label": "consignment mass",
+                  "value": 2.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
+                  "label": "HOC intensity airport-hub",
+                  "value": {
+                    "ttw": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 1000.0,
+                      "n2o": 0.0
+                    },
+                    "wtt": {
+                      "ch4": 0.0,
+                      "co2": 0.0,
+                      "co2e": 0.0,
+                      "n2o": 0.0
+                    }
+                  },
+                  "method": null,
+                  "factor": {
+                    "source": "stub",
+                    "digest": "none"
+                  },
+                  "quality": {
+                    "tier": "Default",
+                    "source_kind": "Secondary"
+                  },
+                  "inputs": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "non_co2_aviation": null
+}
