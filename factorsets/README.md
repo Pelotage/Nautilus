@@ -1,7 +1,27 @@
 # Factorsets
 
-Versioned, content-addressed emission-factor data. Layout: `<source>/<vintage>/` holding
-`manifest.toml` (publisher, vintage, license, method notes, checksum) and `factors.parquet`.
+Versioned, content-addressed emission-factor data. Layout: `<source>/<vintage>/manifest.toml`
+plus the CSV files it lists (plain comma-separated, no quoting; `#` lines are comments).
+
+```toml
+id = "demo"
+publisher = "Nautilus test fixture"
+vintage = 2025
+license = "CC0-1.0"
+redistributable = "yes"   # yes | no | unconfirmed
+source_url = "https://example.invalid/demo"
+notes = "Synthetic values for tests."
+
+[metadata]                # string values only
+unit = "gCO2e/t-km"
+
+[files]
+"factors.csv" = "sha256:<hex>"
+```
+
+Digest rule: each file's SHA-256 is recorded in `[files]` and checked on load. The factorset
+digest is the SHA-256 of `manifest.toml` itself, so it pins every file too; callers may pin it.
+Regenerate a file digest with `sha256sum <file>` (prefix the hex with `sha256:`).
 
 ## Licensing and redistribution
 

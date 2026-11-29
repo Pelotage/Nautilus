@@ -13,3 +13,6 @@ workspace = true
 nautilus-units.workspace = true
 nautilus-model.workspace = true
 nautilus-trace.workspace = true
+serde.workspace = true
+toml.workspace = true
+sha2.workspace = true

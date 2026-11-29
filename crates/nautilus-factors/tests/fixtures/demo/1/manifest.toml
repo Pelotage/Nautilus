@@ -1,0 +1,13 @@
+id = "demo"
+publisher = "Nautilus test fixture"
+vintage = 2025
+license = "CC0-1.0"
+redistributable = "yes"
+source_url = "https://example.invalid/demo"
+notes = "Synthetic values for tests."
+
+[metadata]
+unit = "gCO2e/t-km"
+
+[files]
+"factors.csv" = "sha256:081306994fa9b5108158abea2314192a5acc066ddc0deb1cdc2da586f62fdde4"
