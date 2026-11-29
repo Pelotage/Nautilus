@@ -1,0 +1,54 @@
+{
+  "label": "emissions",
+  "value": 50000.0,
+  "method": "test-method",
+  "factor": null,
+  "quality": null,
+  "inputs": [
+    {
+      "label": "activity",
+      "value": 10000.0,
+      "method": null,
+      "factor": null,
+      "quality": null,
+      "inputs": [
+        {
+          "label": "mass",
+          "value": 10.0,
+          "method": null,
+          "factor": null,
+          "quality": {
+            "tier": "Primary",
+            "source_kind": "Primary"
+          },
+          "inputs": []
+        },
+        {
+          "label": "distance",
+          "value": 1000.0,
+          "method": null,
+          "factor": null,
+          "quality": {
+            "tier": "Primary",
+            "source_kind": "Primary"
+          },
+          "inputs": []
+        }
+      ]
+    },
+    {
+      "label": "intensity",
+      "value": 5.0,
+      "method": null,
+      "factor": {
+        "source": "stub",
+        "digest": "sha256:00"
+      },
+      "quality": {
+        "tier": "Default",
+        "source_kind": "Secondary"
+      },
+      "inputs": []
+    }
+  ]
+}
