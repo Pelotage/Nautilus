@@ -16,3 +16,6 @@ nautilus-trace.workspace = true
 nautilus-factors.workspace = true
 nautilus-geo.workspace = true
 nautilus-core.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

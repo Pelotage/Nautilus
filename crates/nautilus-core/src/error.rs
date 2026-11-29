@@ -16,6 +16,8 @@ pub enum CoreError {
     NonFinite(&'static str),
     /// An allocation share outside [0, 1] or not finite.
     InvalidShare(f64),
+    /// A distance model failed; carries its message.
+    Distance(String),
 }
 
 impl fmt::Display for CoreError {
@@ -26,6 +28,7 @@ impl fmt::Display for CoreError {
             Self::UnknownHoc(k) => write!(f, "unknown HOC: {}", k.id),
             Self::NonFinite(w) => write!(f, "non-finite value: {w}"),
             Self::InvalidShare(s) => write!(f, "invalid allocation share: {s}"),
+            Self::Distance(m) => write!(f, "distance: {m}"),
         }
     }
 }
