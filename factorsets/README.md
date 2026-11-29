@@ -32,3 +32,4 @@ customer-licensed data from outside the repository.
 | Source | Vintage | License | Redistributable |
 | --- | --- | --- | --- |
 | marnet (searoute-py) | 2026-11-29 | EUPL-1.2 | yes |
+| glec v3.1-container | 2024 (Clean Cargo RY2023) | GLEC v3.1, acknowledgement, non-commercial | yes (conditions in manifest) |

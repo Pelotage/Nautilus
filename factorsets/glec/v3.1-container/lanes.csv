@@ -1,0 +1,75 @@
+lane_id,lane_name,cargo,wtw_g_per_teu_km,ttw_g_per_teu_km,wtt_g_per_teu_km,aggregate_g_per_teu_km,table
+industry-average,Industry average,dry,72.7,61.7,11.0,63.7,14
+industry-average,Industry average,reefer,148.0,125.6,22.4,129.7,14
+panama-trade,Panama trade,dry,91.8,77.9,13.9,80.4,14
+panama-trade,Panama trade,reefer,169.8,144.1,25.7,148.8,14
+trans-atlantic,Trans-Atlantic,dry,84.7,71.9,12.8,74.2,14
+trans-atlantic,Trans-Atlantic,reefer,161.6,137.2,24.5,141.7,14
+trans-suez,Trans-Suez,dry,46.8,39.7,7.1,41.0,14
+trans-suez,Trans-Suez,reefer,119.4,101.3,18.1,104.7,14
+trans-pacific,Trans-Pacific,dry,63.5,53.9,9.6,55.7,14
+trans-pacific,Trans-Pacific,reefer,134.1,113.8,20.3,117.6,14
+other-global,Other global,dry,88.3,74.9,13.4,77.4,14
+other-global,Other global,reefer,163.9,139.0,24.8,143.6,14
+asia-to-from-africa,Asia to-from Africa,dry,82.5,70.0,12.5,72.3,14
+asia-to-from-africa,Asia to-from Africa,reefer,160.4,136.1,24.3,140.6,14
+asia-to-from-mediterranean-black-sea,Asia to-from Mediterranean/Black Sea,dry,48.0,40.8,7.3,42.1,14
+asia-to-from-mediterranean-black-sea,Asia to-from Mediterranean/Black Sea,reefer,124.3,105.5,18.8,109.0,14
+asia-to-from-middle-east-india,Asia to-from Middle East/India,dry,73.2,62.1,11.1,64.2,14
+asia-to-from-middle-east-india,Asia to-from Middle East/India,reefer,145.9,123.8,22.1,127.9,14
+asia-to-from-north-america-ec-gulf,Asia to-from North America EC/Gulf,dry,61.7,52.4,9.3,54.1,14
+asia-to-from-north-america-ec-gulf,Asia to-from North America EC/Gulf,reefer,130.1,110.4,19.7,114.0,14
+asia-to-from-north-america-wc,Asia to-from North America WC,dry,64.8,55.0,9.8,56.8,14
+asia-to-from-north-america-wc,Asia to-from North America WC,reefer,137.7,116.8,20.9,120.7,14
+asia-to-from-north-europe,Asia to-from North Europe,dry,44.1,37.5,6.7,38.7,14
+asia-to-from-north-europe,Asia to-from North Europe,reefer,114.8,97.4,17.4,100.6,14
+asia-to-from-oceania,Asia to-from Oceania,dry,97.0,82.3,14.7,85.0,14
+asia-to-from-oceania,Asia to-from Oceania,reefer,173.9,147.5,26.3,152.4,14
+asia-to-from-south-america-incl-central-america,Asia to-from South America (incl. Central America),dry,69.6,59.0,10.5,61.0,14
+asia-to-from-south-america-incl-central-america,Asia to-from South America (incl. Central America),reefer,137.7,116.8,20.9,120.7,14
+europe-north-and-med-to-from-africa,Europe (North & Med) to-from Africa,dry,102.0,86.5,15.4,89.4,14
+europe-north-and-med-to-from-africa,Europe (North & Med) to-from Africa,reefer,187.0,158.7,28.3,163.9,14
+europe-north-and-med-to-from-south-america-incl-central-america,Europe (North & Med) to-from South America (incl. Central America),dry,81.8,69.4,12.4,71.7,14
+europe-north-and-med-to-from-south-america-incl-central-america,Europe (North & Med) to-from South America (incl. Central America),reefer,157.8,133.9,23.9,138.3,14
+europe-north-and-med-to-from-middle-east-india,Europe (North & Med) to-from Middle East/India,dry,62.3,52.9,9.4,54.6,14
+europe-north-and-med-to-from-middle-east-india,Europe (North & Med) to-from Middle East/India,reefer,138.2,117.2,20.9,121.1,14
+europe-north-and-med-to-from-oceania-via-suez-via-panama,Europe (North & Med) to-from Oceania (via Suez/via Panama),dry,89.7,76.1,13.6,78.6,14
+europe-north-and-med-to-from-oceania-via-suez-via-panama,Europe (North & Med) to-from Oceania (via Suez/via Panama),reefer,159.3,135.1,24.1,139.6,14
+mediterranean-black-sea-to-from-north-america-ec-gulf,Mediterranean/Black Sea to-from North America EC/Gulf,dry,91.7,77.8,13.9,80.4,14
+mediterranean-black-sea-to-from-north-america-ec-gulf,Mediterranean/Black Sea to-from North America EC/Gulf,reefer,173.4,147.1,26.3,152.0,14
+mediterranean-black-sea-to-from-north-america-wc,Mediterranean/Black Sea to-from North America WC,dry,64.3,54.6,9.7,56.4,14
+mediterranean-black-sea-to-from-north-america-wc,Mediterranean/Black Sea to-from North America WC,reefer,149.0,126.4,22.6,130.6,14
+north-america-ec-gulf-wc-to-from-africa,North America EC/Gulf/WC to-from Africa,dry,127.0,107.7,19.2,111.3,14
+north-america-ec-gulf-wc-to-from-africa,North America EC/Gulf/WC to-from Africa,reefer,205.5,174.3,31.1,180.1,14
+north-america-ec-gulf-wc-to-from-oceania,North America EC/Gulf/WC to-from Oceania,dry,84.5,71.7,12.8,74.1,14
+north-america-ec-gulf-wc-to-from-oceania,North America EC/Gulf/WC to-from Oceania,reefer,151.8,128.8,23.0,133.1,14
+north-america-ec-gulf-wc-to-from-south-america-incl-central-america,North America EC/Gulf/WC to-from South America (incl. Central America),dry,95.9,81.4,14.5,84.1,14
+north-america-ec-gulf-wc-to-from-south-america-incl-central-america,North America EC/Gulf/WC to-from South America (incl. Central America),reefer,174.1,147.7,26.4,152.6,14
+intra-ne-asia,Intra NE Asia,dry,114.9,97.5,17.4,100.7,15
+intra-ne-asia,Intra NE Asia,reefer,202.0,171.4,30.6,177.1,15
+intra-se-asia,Intra SE Asia,dry,132.4,112.4,20.1,116.1,15
+intra-se-asia,Intra SE Asia,reefer,222.7,189.0,33.7,195.2,15
+north-europe-to-from-mediterranean-black-sea,North Europe to-from Mediterranean/Black Sea,dry,73.5,62.3,11.1,64.4,15
+north-europe-to-from-mediterranean-black-sea,North Europe to-from Mediterranean/Black Sea,reefer,149.4,126.8,22.6,131.0,15
+intra-mediterranean-black-sea,Intra Mediterranean/Black Sea,dry,156.9,133.1,23.8,137.5,15
+intra-mediterranean-black-sea,Intra Mediterranean/Black Sea,reefer,274.0,232.5,41.5,240.2,15
+intra-north-europe,Intra North Europe,dry,161.2,136.8,24.4,141.3,15
+intra-north-europe,Intra North Europe,reefer,268.0,227.4,40.6,234.9,15
+intra-middle-east-india,Intra Middle East/India,dry,121.3,102.9,18.4,106.3,15
+intra-middle-east-india,Intra Middle East/India,reefer,213.6,181.2,32.3,187.2,15
+other,Other,dry,96.9,82.2,14.7,84.9,15
+other,Other,reefer,185.8,157.7,28.2,162.9,15
+north-america-ec-gulf-wc-to-from-middle-east-india,North America EC/Gulf/WC to-from Middle East/India,dry,83.1,70.5,12.6,72.8,15
+north-america-ec-gulf-wc-to-from-middle-east-india,North America EC/Gulf/WC to-from Middle East/India,reefer,154.0,130.7,23.3,135.0,15
+north-europe-to-from-north-america-ec-gulf,North Europe to-from North America EC/Gulf,dry,89.0,75.5,13.5,78.0,15
+north-europe-to-from-north-america-ec-gulf,North Europe to-from North America EC/Gulf,reefer,163.8,139.0,24.8,143.6,15
+south-america-incl-central-america-to-from-africa,South America (incl. Central America) to-from Africa,dry,115.2,97.8,17.5,101.0,15
+south-america-incl-central-america-to-from-africa,South America (incl. Central America) to-from Africa,reefer,199.5,169.3,30.2,174.9,15
+intra-africa,Intra Africa,dry,131.3,111.4,19.9,115.1,15
+intra-africa,Intra Africa,reefer,244.1,207.2,37.0,214.0,15
+intra-north-america-ec-gulf-wc,Intra North America EC/Gulf/WC,dry,244.7,207.6,37.1,214.5,15
+intra-north-america-ec-gulf-wc,Intra North America EC/Gulf/WC,reefer,336.0,285.1,50.9,294.5,15
+intra-south-america,Intra South America,dry,114.2,96.9,17.3,100.1,15
+intra-south-america,Intra South America,reefer,201.1,170.7,30.5,176.3,15
+se-asia-to-from-ne-asia,SE Asia to-from NE Asia,dry,102.8,87.2,15.6,90.1,15
+se-asia-to-from-ne-asia,SE Asia to-from NE Asia,reefer,180.0,152.8,27.3,157.8,15

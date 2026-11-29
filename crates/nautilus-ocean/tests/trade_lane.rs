@@ -151,6 +151,21 @@ fn wtw_split_when_only_wtw() {
     assert!((r.wtt.value.0 - 0.15 * r.wtw.value.0).abs() < 1e-9);
 }
 
+/// Validates the rounded published split is rescaled to the published WTW. Oracle: hand
+/// arithmetic, 37.5 + 6.7 = 44.2 != 44.1, so ttw' + wtt' must equal 44.1 exactly (per TEU-km)
+/// with the ttw/wtt ratio preserved at 37.5/6.7. sfd basis, 10 t per TEU: x 1/10.
+#[test]
+fn split_is_rescaled_to_published_wtw() {
+    let fs = load("rescale", &base("sfd"), "demo,Demo,dry,44.1,37.5,6.7\n");
+    let toc = TradeLaneToc::new(&fs, 10.0).unwrap();
+    let i = toc
+        .intensity(&key("demo/dry"), &Ctx::default())
+        .unwrap()
+        .value;
+    assert_eq!((i.ttw.co2e + i.wtt.co2e) * 10.0, 44.1);
+    assert!((i.ttw.co2e / i.wtt.co2e - 37.5 / 6.7).abs() <= 1e-12);
+}
+
 /// Validates construction-time rejection. Oracle: each case is built to break exactly one rule
 /// (51 + 9 != 61; daf line removed; unit "g/t-km"; repeated lane/cargo; cargo "tanker").
 #[test]

@@ -81,8 +81,9 @@ fn secondary_default() -> DataQuality {
 /// TOC provider over a trade-lane factorset (`lanes.csv`, g CO2e per TEU-km, WTW source).
 #[derive(Debug, Clone)]
 pub struct TradeLaneToc {
-    /// "lane/cargo" -> (wtw, ttw, wtt) g CO2e per TEU-km.
-    lanes: BTreeMap<String, (f64, f64, f64)>,
+    /// "lane/cargo" -> (wtw, ttw, wtt, rescale) g CO2e per TEU-km; ttw + wtt == wtw exactly,
+    /// `rescale` = published wtw / (ttw + wtt).
+    lanes: BTreeMap<String, (f64, f64, f64, f64)>,
     daf_factor: f64,
     tonnes_per_teu: f64,
     factor_ref: FactorRef,
@@ -144,7 +145,7 @@ impl TradeLaneToc {
                     if !(0.0..=1.0).contains(&s) {
                         return Err(bad(format!("wtt_share_of_wtw {s} must be in [0, 1]")));
                     }
-                    (w - s * w, s * w)
+                    (w - s * w, s * w, 1.0)
                 }
                 (false, false) => {
                     let (a, b) = (parse_f64(t, r, ttw, FILE)?, parse_f64(t, r, wtt, FILE)?);
@@ -153,7 +154,17 @@ impl TradeLaneToc {
                             "lane {key}: ttw {a} + wtt {b} does not match wtw {w}"
                         )));
                     }
-                    (a, b)
+                    if a + b == 0.0 {
+                        if w != 0.0 {
+                            return Err(bad(format!("lane {key}: ttw + wtt is 0 but wtw is {w}")));
+                        }
+                        (a, b, 1.0)
+                    } else {
+                        // The published WTW is authoritative: rescale the rounded split to it.
+                        let scale = w / (a + b);
+                        let a2 = a * scale;
+                        (a2, w - a2, scale)
+                    }
                 }
                 _ => {
                     return Err(bad(format!(
@@ -164,7 +175,10 @@ impl TradeLaneToc {
             if w < 0.0 || split.0 < 0.0 || split.1 < 0.0 {
                 return Err(bad(format!("lane {key}: negative factor")));
             }
-            if lanes.insert(key.clone(), (w, split.0, split.1)).is_some() {
+            if lanes
+                .insert(key.clone(), (w, split.0, split.1, split.2))
+                .is_some()
+            {
                 return Err(bad(format!("duplicate lane {key}")));
             }
         }
@@ -180,7 +194,7 @@ impl TradeLaneToc {
 
 impl TocProvider for TradeLaneToc {
     fn intensity(&self, k: &TocKey, _c: &Ctx) -> Result<Traced<EmissionIntensity>, CoreError> {
-        let &(wtw, ttw, wtt) = self
+        let &(wtw, ttw, wtt, rescale) = self
             .lanes
             .get(&k.id)
             .ok_or_else(|| CoreError::UnknownToc(k.clone()))?;
@@ -202,10 +216,11 @@ impl TocProvider for TradeLaneToc {
             "tonnes per TEU"
         };
         let tpt = Traced::leaf(self.tonnes_per_teu, tpt_label).with_quality(secondary_default());
+        let resc = Traced::leaf(rescale, "published split rescaled to WTW (rounding)");
         Ok(Traced::derived(
             i,
             "TOC intensity per t-km",
-            &[&lane.node, &daf.node, &tpt.node],
+            &[&lane.node, &resc.node, &daf.node, &tpt.node],
         ))
     }
 }

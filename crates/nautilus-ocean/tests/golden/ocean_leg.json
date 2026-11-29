@@ -113,6 +113,14 @@
               "inputs": []
             },
             {
+              "label": "published split rescaled to WTW (rounding)",
+              "value": 1.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
+              "inputs": []
+            },
+            {
               "label": "distance adjustment factor",
               "value": 1.0,
               "method": null,
@@ -245,6 +253,14 @@
                 "tier": "Default",
                 "source_kind": "Secondary"
               },
+              "inputs": []
+            },
+            {
+              "label": "published split rescaled to WTW (rounding)",
+              "value": 1.0,
+              "method": null,
+              "factor": null,
+              "quality": null,
               "inputs": []
             },
             {
@@ -390,6 +406,14 @@
                   "inputs": []
                 },
                 {
+                  "label": "published split rescaled to WTW (rounding)",
+                  "value": 1.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
+                  "inputs": []
+                },
+                {
                   "label": "distance adjustment factor",
                   "value": 1.0,
                   "method": null,
@@ -519,6 +543,14 @@
                     "tier": "Default",
                     "source_kind": "Secondary"
                   },
+                  "inputs": []
+                },
+                {
+                  "label": "published split rescaled to WTW (rounding)",
+                  "value": 1.0,
+                  "method": null,
+                  "factor": null,
+                  "quality": null,
                   "inputs": []
                 },
                 {

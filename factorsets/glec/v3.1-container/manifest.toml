@@ -1,0 +1,20 @@
+id = "glec-v3.1-container"
+publisher = "Smart Freight Centre (GLEC Framework v3.1), data from Clean Cargo"
+vintage = 2024
+license = "GLEC Framework v3.1 (c) Smart Freight Centre 2024: reproduction permitted with acknowledgement; no resale or commercial use without written permission"
+redistributable = "yes"
+source_url = "https://knowledgeplatform.ecta.com/wp-content/uploads/2024/10/GLEC_FRAMEWORK_v3_23_10_24_B.pdf"
+notes = "Tables 14 (p. 109) and 15 (p. 110), Sea transport emission intensity values - Container Vessels. Derived from Clean Cargo trade lane factors, reporting year 2023. WTW CO2e, 70 % industry average load factor; end user values include +15 % distance between actual and shortest feasible distance (so distance_basis = sfd). Lane 'Other' (Table 15) has no published values and is omitted. Acknowledgement: Smart Freight Centre, Global Logistics Emissions Council Framework for Logistics Emissions Accounting and Reporting v3.1, 2024."
+
+[metadata]
+unit = "gCO2e/TEU-km"
+scope = "wtw"
+distance_basis = "sfd"
+daf = "1.15"
+utilisation_basis = "70pct"
+gwp_basis = "AR6"
+data_year = "2023"
+passage_mix = "not stated in source"
+
+[files]
+"lanes.csv" = "sha256:6a68995f8f99c624fe8cd4051da4011097338420dfbf28744af9046666fed188"
