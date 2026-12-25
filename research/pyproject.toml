@@ -1,0 +1,9 @@
+[project]
+name = "nautilus-research"
+version = "0.1.0"
+description = "Python sidecar: calibration and validation against the Rust engine. Never reimplements the math."
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["numpy", "scipy", "statsmodels", "pandas", "maturin"]
